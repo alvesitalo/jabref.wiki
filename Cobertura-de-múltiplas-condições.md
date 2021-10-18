@@ -14,8 +14,8 @@ Método: `static getRating()`
 | :-------: |:-------:| :-------:|
 | 1 | rating == 0 | 0is not a valid ranking |
 | 2 | 1 <= rating <= 5 | rank* |
-| 2 | rating == 6 | 6is not a valid ranking |
-| 2 | rating > 6 | *is not a valid ranking |
+| 3 | rating == 6 | 6is not a valid ranking |
+| 4 | rating > 6 | *is not a valid ranking |
 
 ​* ​= número escolhido no input
 
